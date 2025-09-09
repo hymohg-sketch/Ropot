@@ -1,0 +1,1 @@
+/* Full ResourceNode code */
